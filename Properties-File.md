@@ -1,6 +1,6 @@
 ### Configuration
 
-In your project's directory, create a file called: `application.properties` with this following content:
+In your project's directory, create a file called: `src/main/resources/application.properties` with this following content:
 
 ```properties
 gitHubUrl: https://api.github.com/
