@@ -4,7 +4,7 @@ Here you can find configuration, run options and another project related informa
 
 ## Configuration
 
-* [Properties file](Properties-File)
+[Properties file](Properties-File)
 
 ## Run
 
