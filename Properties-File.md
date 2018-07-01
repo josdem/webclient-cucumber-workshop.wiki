@@ -7,3 +7,5 @@ gitHubUrl: https://api.github.com/
 username: josdem
 token: token
 ```
+
+This project is using Github’s [Basic Authentication](https://developer.github.com/v3/auth/#basic-authentication) and requires your Github username and access token that you can generate from here: [Personal Access Token](https://github.com/settings/tokens).
