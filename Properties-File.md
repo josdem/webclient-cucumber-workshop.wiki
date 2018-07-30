@@ -3,9 +3,9 @@
 In your project's directory, create a file called: `src/main/resources/application.properties` with this following content:
 
 ```properties
-gitHubUrl: https://api.github.com/
-username: josdem
-token: token
+github.api.url=https://api.github.com/
+username=your_username
+token=token
 ```
 
 This project is using Github’s [Basic Authentication](https://developer.github.com/v3/auth/#basic-authentication) and requires your Github username and access token that you can generate from here: [Personal Access Token](https://github.com/settings/tokens).
