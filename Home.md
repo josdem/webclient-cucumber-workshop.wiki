@@ -1,4 +1,4 @@
-# Welcome to the WebCleint Workshop wiki
+# Welcome to the WebClient Workshop wiki
 
 Here you can find configuration, run options and another project related information
 
