@@ -4,6 +4,7 @@ In your project's directory, create a file called: `src/main/resources/applicati
 
 ```properties
 github.api.url=https://api.github.com/
+github.labels.path=path_to_your_github_labels_project
 username=your_username
 token=token
 ```
