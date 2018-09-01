@@ -6,8 +6,14 @@ Here you can find configuration, run options and another project related informa
 
 [Properties file](Properties-File)
 
-## Run
+## Run with Gradle
 
 ```bash
 gradle test
+```
+
+## Run with Maven
+
+```bash
+mvn test
 ```
